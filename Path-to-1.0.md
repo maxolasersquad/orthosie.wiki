@@ -1,4 +1,5 @@
 The following outlines the minimal features needed before I will consider tagging a 1.0 release.
+
 1. Ability to add and edit inventory.
 
 2. Ability to complete a transaction.
