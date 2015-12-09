@@ -8,6 +8,6 @@ The following outlines the minimal features needed before I will consider taggin
 
 4. Ability to end a shift.
 
-5. After a shift has completed an "end-of-shit" report is printed.
+5. After a shift has completed an "end-of-shift" report is printed.
 
 6. A reasonable amount of testing a bug squashing has been performed.
