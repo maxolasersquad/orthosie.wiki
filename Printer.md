@@ -1,7 +1,7 @@
 # Printer
 ## Driver Examples
+### Defining the printer
 ```
-# will use the orthosie driver, interface is ignored
 printer = Printer('/dev/null')  # will use the orthosie driver
 
 # will use the orthosie driver, interface is ignored
@@ -9,7 +9,10 @@ printer = Printer({'spool': '/dev/null', 'driver': 'orthosie', 'interface': ''})
 
 # will use the python-escpos driver
 printer = Printer({'spool': '192.168.192.168', 'driver': 'escpos', 'interface': 'network'})
+```
 
+### Using the printer
+```
 kwargs = {'font': 'A', 'align': 'CENTER'}
 printer.set(**kwargs)  # set the printer formatting
 
